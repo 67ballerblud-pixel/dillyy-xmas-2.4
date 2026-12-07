@@ -1,0 +1,20 @@
+name: DillyyXmas
+version: 2.2
+main: me.fix.xmas.Xmas
+api-version: "1.21"
+commands:
+  xmas:
+    description: Christmas info and admin tools
+    usage: /xmas [catalog|streak|snow|enchants|present|show|give|book|enchant|boss|mailbox|timezone|adventnpc|reset|reload]
+    aliases: [christmas]
+  advent:
+    description: Open the advent calendar
+    usage: /advent
+permissions:
+  xmas.use:
+    default: true
+  xmas.mailbox.use:
+    description: Use Christmas Mailboxes (send and collect gifts)
+    default: true
+  xmas.admin:
+    default: op
